@@ -1,16 +1,23 @@
-## Hi there 👋
+# Name
 
-<!--
-**moonlit003/moonlit003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer · Full-Stack & Distributed Systems
 
-Here are some ideas to get you started:
+Building high-throughput APIs, developer tooling, and reliable cloud infrastructure. Currently working on [Project Name](https://github.com/username/project).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Projects
+- **[Project One](https://github.com/username/project-one)** `Go` `gRPC` `PostgreSQL`
+  Distributed task scheduler handling 10k+ concurrent jobs with sub-second latency.
+- **[Project Two](https://github.com/username/project-two)** `TypeScript` `React` `SQLite`
+  Local-first CLI and web dashboard for inspecting container network traffic.
+- **[Project Three](https://github.com/username/project-three)** `Python` `Rust`
+  High-speed log parser with zero-copy deserialization.
+
+### Stack
+<p>
+  <img src="https://skillicons.dev/icons?i=go,py,ts,rust,react,postgres,redis,docker,linux&theme=dark" alt="Tech Stack" />
+</p>
+
+### Connect
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/username)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/username)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:you@example.com)
