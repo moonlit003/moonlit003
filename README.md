@@ -3,7 +3,7 @@
 </p>
 
 ### about
-18-year-old software developer & game designer. exploring the intersection of code, art, and machine learning.
+18-year-old software developer, ml & game design enthusiast. exploring the intersection of code, art, and machine learning.
 
 ### core skills
 - **languages**: JavaScript • TypeScript • Python • SQL
